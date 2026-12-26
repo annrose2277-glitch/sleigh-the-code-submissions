@@ -8,7 +8,7 @@ You are invited to contribute a unique, coded ornament to our shared virtual Chr
 ## 📝 Participant Registration
 
 > [!IMPORTANT]
-> To be officially registered for this event and receive your certificate, you **must** add your details to the participant list below.
+> To be officially registered for this event , you **must** add your details to the participant list below.
 
 ### How to Register
 1. Copy this template:
