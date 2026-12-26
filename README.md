@@ -8,7 +8,7 @@ You are invited to contribute a unique, coded ornament to our shared virtual Chr
 ## 📝 Participant Registration
 
 > [!IMPORTANT]
-> To be officially registered for this event , you **must** add your details to the participant list below.
+> To be officially registered for this event and receive your certificate, you **must** add your details to the participant list below.
 
 ### How to Register
 1. Copy this template:
@@ -31,7 +31,7 @@ You are invited to contribute a unique, coded ornament to our shared virtual Chr
 
 To get your decoration on the tree, submit your files via a **GitHub Pull Request**. Follow these steps carefully:
 
-### Step 1: Fork and Clone
+### Step 1: Fork, Clone & Keep Upstream Updated
 1. Navigate to the `sleigh-the-code-submissions` repository.
 2. Click the **Fork** button in the top-right corner to create a copy of the repo in your own GitHub account.
 3. Clone your forked repository to your local machine:
@@ -39,17 +39,39 @@ To get your decoration on the tree, submit your files via a **GitHub Pull Reques
    git clone [https://github.com/](https://github.com/)[YOUR_USERNAME]/sleigh-the-code-submissions.git
    cd sleigh-the-code-submissions
    ```
+4. **Keep your fork synced with upstream** before making any further changes to avoid merge conflicts:
+   * **On GitHub:** Click **"Sync fork" → "Update branch"** on your forked repo page, then run `git pull origin main` locally.
+   * **Or via Git CLI:**
+     ```bash
+     # Add the original repository as upstream (only needed once)
+     git remote add upstream [https://github.com/](https://github.com/)[ORIGINAL_OWNER]/sleigh-the-code-submissions.git
+
+     # Fetch and merge the latest changes before editing
+     git fetch upstream
+     git merge upstream/main
+     ```
+
+> [!IMPORTANT]
+> Always pull the latest updates from the **upstream** repository before making further changes in your folder or editing the `README.md`.
 
 ---
 
 ### Step 2: Create Your Submission Folder
-Create a folder named **exactly** after your GitHub username inside the `submissions/` directory.
+Create a folder named **exactly** after your GitHub username **directly inside the `submissions/` directory**.
+
+> [!CAUTION]
+> * **Do NOT make any changes in other participants' folders.** Never edit, rename, or delete someone else's files.
+> * **Double-check your folder location:** Make sure you create your folder directly under `submissions/` — do **not** accidentally create your folder inside another person's folder.
+> * **Sample Reference:** A sample folder named `ann rose mathew` is already created inside `submissions/` for reference. Use it as a guide, and do not modify it.
 
 **Required Directory Structure:**
 ```text
 sleigh-the-code-submissions/
 └── submissions/
-    └── [your-github-username]/
+    ├── ann rose mathew/            # Sample folder for reference (do not edit)
+    │   ├── metadata.json
+    │   └── [sample-asset].glb
+    └── [your-github-username]/     # Create YOUR folder directly under submissions/
         ├── metadata.json
         └── [your-asset-file].glb   # (or .png)
 ```
@@ -76,4 +98,48 @@ You can submit either a **3D model** or a **2D image**.
 ---
 
 ### Step 4: Create the `metadata.json` File
-The system uses a strict
+The system uses a strict metadata check to place your ornament and register your participation. Create a file named `metadata.json` inside your folder with this exact structure:
+
+```json
+{
+  "name": "Your Full Name",
+  "college": "Your College/University Name",
+  "sem_branch": "Semester X, Branch Name",
+  "email": "yourname@gmail.com",
+  "phone": "+91 XXXXXXXXXX",
+  "type": "3D",
+  "asset": "your-ornament.glb"
+}
+```
+
+> [!IMPORTANT]
+> **MANDATORY INFORMATION:** Please fill out all fields in `metadata.json` accurately. This data is required for the 3D scene credits and certification. Submissions with missing or placeholder information will be rejected.
+
+---
+
+### Step 5: Submit via Pull Request
+1. Sync with upstream one more time if needed, then add, commit, and push your changes (including your update to the **Participant Registration** list in this `README.md`):
+   ```bash
+   git add .
+   git commit -m "Add ornament submission and registration for [Your Name]"
+   git push origin main
+   ```
+2. Go to the original `sleigh-the-code-submissions` repository on GitHub.
+3. Click **"Compare & pull request"** and submit it for review.
+
+---
+
+## ✅ Submission Checklist
+
+Before submitting your Pull Request, verify the following:
+
+- [ ] I synced my repository with the **upstream** repo before making changes.
+- [ ] I added my details to the **Participant Registration** table in the `README.md`.
+- [ ] My folder is created **directly inside `submissions/`** (not inside someone else's folder) and matches my GitHub username exactly.
+- [ ] I have **not** made any changes inside other participants' folders (including the `ann rose mathew` sample folder).
+- [ ] I included a `metadata.json` file with all personal details accurately filled out.
+- [ ] The `type` field in my JSON (`"3D"` or `"2D"`) matches my asset file extension.
+- [ ] **(3D)** My model is a `.glb` file and is centered at `(0, 0, 0)`.
+- [ ] **(3D)** I removed all floor planes, lighting rigs, and background objects.
+- [ ] **(2D)** My image is a `.png` file with a fully transparent background.
+- [ ] My asset filename in the folder matches the `asset` field in `metadata.json` exactly.
