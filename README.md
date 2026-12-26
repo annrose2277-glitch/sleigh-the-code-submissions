@@ -1,12 +1,9 @@
-Since your project has evolved into the more polished **"Sleigh_the_code 3.0 — A Shared Christmas Tree"** version, the instructions for participants need to be professional and technically precise to ensure the deterministic placement and isolated 3D viewer work correctly.
-
-Below is the complete, copy-pasteable content for your `README.md`. It covers the entire journey from forking the repository to the final submission.
 
 ***
 
-# 🎄 Evergreen — A Shared Christmas Tree
+# 🎄 𝕾𝖑𝖊𝖎𝖌𝖍-𝖙𝖍𝖊-𝖈𝖔𝖉𝖊 3.0 — A Shared Christmas Tree
 
-Welcome to **Sleigh_the_code**! You are invited to contribute a unique, coded ornament to our shared virtual Christmas tree. Your creation will be dynamically loaded into a detailed 3D living room scene, where visitors can orbit the room and inspect your work in an isolated 3D viewer.
+Welcome to **𝕾𝖑𝖊𝖎𝖌𝖍-𝖙𝖍𝖊-𝖈𝖔𝖉𝖊 3.0**! You are invited to contribute a unique, coded ornament to our shared virtual Christmas tree. Your creation will be dynamically loaded into a detailed 3D living room scene, where visitors can orbit the room and inspect your work in an isolated 3D viewer.
 
 ## 🛠️ How to Participate
 
