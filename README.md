@@ -1,86 +1,79 @@
-🎄 Sleigh the Code: The Great Virtual Ornament Challenge 💻
-Leave your mark on the digital forest! ❄️
+# 🎄 𝕾𝖑𝖊𝖎𝖌𝖍-𝖙𝖍𝖊-𝖈𝖔𝖉𝖊 3.0 — A Shared Christmas Tree
 
-Welcome to Sleigh the Code, a collaborative art and coding event. We are building a massive, interactive 3D Christmas tree, and we need your creativity to decorate it. Whether you are a master of 3D sculpting, a 2D digital artist, or a Python enthusiast, your work will be dynamically loaded into our virtual world for everyone to see.
+Welcome to **𝕾𝖑𝖊𝖎𝖌𝖍-𝖙𝖍𝖊-𝖈𝖔𝖉𝖊 3.0**! 🎅✨  
+You are invited to contribute a unique, coded ornament to our shared virtual Christmas tree. Your creation will be dynamically loaded into a detailed **3D living room scene**, where visitors can orbit the room and inspect your work in an isolated 3D viewer.
 
-🚀 Your Mission: How to Submit
-To ensure your creation hangs perfectly on the tree, please follow this a precise "blueprint" for your submission.
+---
 
-📂 Step 1: The Folder Blueprint
-Your submission needs its own home. Create a folder inside the submissions/ directory named exactly after your GitHub username.
+## 📝 Participant Registration
 
-The layout should look exactly like this:
+> [!IMPORTANT]
+> To be officially registered for this event and receive your certificate, you **must** add your details to the participant list below.
 
-text
+### How to Register
+1. Copy this template:
+   ```text
+   | Name | College | Sem & Branch | Email | Phone | GitHub Username |
+   ```
+2. Edit this `README.md` file.
+3. Paste your filled-in details as a new row at the bottom of the table below.
 
+### Registered Participants
 
+| Name | College | Sem & Branch | Email | Phone | GitHub Username |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| John Doe | ABC Institute | Sem 4, CSE | john@gmail.com | +91 9876543210 | `johndoe123` |
+| *(Add your details here!)* | | | | | |
+
+---
+
+## 🛠️ How to Participate
+
+To get your decoration on the tree, submit your files via a **GitHub Pull Request**. Follow these steps carefully:
+
+### Step 1: Fork and Clone
+1. Navigate to the `sleigh-the-code-submissions` repository.
+2. Click the **Fork** button in the top-right corner to create a copy of the repo in your own GitHub account.
+3. Clone your forked repository to your local machine:
+   ```bash
+   git clone [https://github.com/](https://github.com/)[YOUR_USERNAME]/sleigh-the-code-submissions.git
+   cd sleigh-the-code-submissions
+   ```
+
+---
+
+### Step 2: Create Your Submission Folder
+Create a folder named **exactly** after your GitHub username inside the `submissions/` directory.
+
+**Required Directory Structure:**
+```text
 sleigh-the-code-submissions/
 └── submissions/
-    └── your-github-username/
+    └── [your-github-username]/
         ├── metadata.json
-        └── your-ornament.glb  (or .png)
-📄 Step 2: The Identity Card (metadata.json)
-The virtual tree reads this file to know who created the art and how to render it. Create a file named metadata.json with the following format:
+        └── [your-asset-file].glb   # (or .png)
+```
 
-json
+---
 
+### Step 3: Create Your Asset
+You can submit either a **3D model** or a **2D image**.
 
-{
-  "name": "Your Full Name",
-  "type": "3D", 
-  "asset": "your-ornament.glb"
-}
-name: The name that will glow in the UI when someone clicks your ornament.
-type: Must be either "3D" or "2D".
-asset: The exact filename of your upload (including the extension).
-🎨 Choose Your Path: Asset Requirements
-🧊 Path A: The 3D Sculptor (Preferred)
-Create a tangible piece of digital art that visitors can rotate and admire.
+#### 🧊 Option A: 3D Decoration *(Recommended)*
+* **Format:** `.glb` (Binary glTF) only.
+* **Origin:** The model must be centered at the origin `(0, 0, 0)`. If it is offset, it will not rotate or zoom correctly in the viewer.
+* **Geometry:** A complete 360-degree model. No background planes, floors, or lighting rigs.
+* **Textures:** All materials and textures must be embedded within the `.glb` file.
+* **Optimization:** Keep polygon counts low to ensure the scene remains smooth for all users.
+* **Scale:** Design it to be a small ornament (e.g., a bauble, a tiny toy, a star).
 
-Format: .glb (Binary glTF) only.
-The Golden Rule: Center your model at the origin 
-(
-0
-,
-0
-,
-0
-)
-(0,0,0). This ensures it rotates on its own axis and doesn't "fly away" when zoomed.
-The Details:
-Geometry: A complete 360-degree model.
-Materials: All textures must be embedded inside the .glb.
-Cleanliness: No floors, no background planes, and no watermarks.
-Performance: Keep your polygon count optimized so the tree stays smooth!
-Scale: Imagine it as a small ornament—not a giant building!
-🖼️ Path B: The 2D Designer
-Add a pop of color and style with a digital illustration.
+#### 🖼️ Option B: 2D Decoration
+* **Format:** `.png` only.
+* **Transparency:** Must have a fully transparent background.
+* **Alignment:** Ensure the artwork is centered within the image canvas.
+* **Style:** The asset will be rendered as a non-tone-mapped plane to preserve your original colors.
 
-Format: .png only.
-The Golden Rule: Must have a fully transparent background.
-The Details:
-Quality: High resolution, but reasonable file size.
-Alignment: Ensure your artwork is centered on a square canvas.
-🛠️ Pro Tips for Coders
-If you are generating your ornaments using Python, we recommend these powerful libraries to get the job done:
+---
 
-For 3D: Use trimesh or bpy (Blender Python API) for precise .glb exports.
-For 2D: Use Pillow (PIL) to handle alpha channels and transparency.
-✅ The Final Checklist
-Before you hit "Submit," run through this list to ensure your ornament appears:
-
- My folder is in submissions/ and named after my username.
- I have included a metadata.json file.
- The filename in my JSON matches my actual file exactly.
- (3D) My model is a .glb and centered at 
-(
-0
-,
-0
-,
-0
-)
-(0,0,0).
- (3D) I have removed all background floors/planes.
- (2D) My image is a .png with a transparent background.
-We can't wait to see what you create. Happy Coding! 🎅✨*
+### Step 4: Create the `metadata.json` File
+The system uses a strict
