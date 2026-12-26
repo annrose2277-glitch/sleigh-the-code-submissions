@@ -1,0 +1,1 @@
+Please fork this repo, create a folder with your username in /submissions, and include a metadata.json and your .glb or .png file.
