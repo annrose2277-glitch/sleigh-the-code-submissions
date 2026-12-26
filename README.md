@@ -1,6 +1,3 @@
-
-***
-
 # 🎄 𝕾𝖑𝖊𝖎𝖌𝖍-𝖙𝖍𝖊-𝖈𝖔𝖉𝖊 3.0 — A Shared Christmas Tree
 
 Welcome to **𝕾𝖑𝖊𝖎𝖌𝖍-𝖙𝖍𝖊-𝖈𝖔𝖉𝖊 3.0**! You are invited to contribute a unique, coded ornament to our shared virtual Christmas tree. Your creation will be dynamically loaded into a detailed 3D living room scene, where visitors can orbit the room and inspect your work in an isolated 3D viewer.
@@ -48,16 +45,28 @@ You can submit either a 3D model or a 2D image.
 *   **Style**: The asset will be rendered as a non-tone-mapped plane to preserve your original colors.
 
 ### Step 4: Create the `metadata.json` File
-The system uses a strict metadata check to place your ornament. Create a file named `metadata.json` inside your folder with this exact structure:
+The system uses a strict metadata check to place your ornament and register your participation. Create a file named `metadata.json` inside your folder with this exact structure:
 
 ```json
 {
   "name": "Your Full Name",
+  "college": "Your College/University Name",
+  "sem_branch": "Semester X, Branch Name",
+  "email": "yourname@gmail.com",
+  "phone": "+91 XXXXXXXXXX",
   "type": "3D",
   "asset": "your-ornament.glb"
 }
 ```
+
+> [!IMPORTANT]
+> **⚠️ MANDATORY INFORMATION:** Please fill out all fields in the `metadata.json` file accurately. This data is required for registration, credits, and certification. **Submissions with missing or "placeholder" information will be rejected.**
+
 *   **`name`**: The name displayed in the UI when your ornament is clicked.
+*   **`college`**: Full name of your institution.
+*   **`sem_branch`**: Your current semester and academic branch (e.g., "Sem 4, CSE").
+*   **`email`**: A valid Gmail address for communication.
+*   **`phone`**: Your contact number including country code.
 *   **`type`**: Must be exactly `"3D"` or `"2D"`.
 *   **`asset`**: The exact filename of your uploaded asset (case-sensitive).
 
@@ -76,7 +85,7 @@ The system uses a strict metadata check to place your ornament. Create a file na
 ## ✅ Submission Checklist
 Before submitting your Pull Request, verify the following:
 - [ ] My folder is inside `submissions/` and matches my GitHub username.
-- [ ] I have included a `metadata.json` file.
+- [ ] I have included a `metadata.json` file with **all personal details filled out**.
 - [ ] The `type` field in my JSON (`"3D"` or `"2D"`) matches my file extension.
 - [ ] (3D) My model is a `.glb` and is centered at $(0,0,0)$.
 - [ ] (3D) I have removed all floor planes and background objects.
