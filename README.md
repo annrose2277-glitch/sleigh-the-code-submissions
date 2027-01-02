@@ -23,8 +23,7 @@ You are invited to contribute a unique, coded ornament to our shared virtual Chr
 | Name | College | Sem & Branch | Email | Phone | GitHub Username |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | John Doe | ABC Institute | Sem 4, CSE | john@gmail.com | +91 9876543210 | `johndoe123` |
-| *(Add your details here!)* | | | | | |
-
+|| Vygha Prasad | LBSITW | S4 CSE |vyghaprasad2@gmail.com | 9074351739 | vyghaprasad2-blip |
 ---
 
 ## 🛠️ How to Participate
